@@ -111,5 +111,5 @@ the hand-curated Persian entries in `data/persian-index.json`.
 
 ## License
 
-[MIT](LICENSE) — bundled third-party components keep their own licenses; see
+[GNU General Public License v2.0](LICENSE) — bundled third-party components keep their own licenses; see
 [CREDITS.md](CREDITS.md).
